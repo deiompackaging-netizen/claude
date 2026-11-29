@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_scanned": "2026-11-28",
+  "last_scanned": "2026-11-29",
   "programs": [
     {
       "name": "Add appqr.io affiliate program",
@@ -2654,6 +2654,21 @@
       "source_url": "https://github.com/tubeagentkit/awesome-black-friday-ai-deals/pull/43",
       "source": "GitHub PR search",
       "score": 35,
+      "last_verified": null,
+      "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
+    },
+    {
+      "name": "Add Orkas to the AI developer tools catalog",
+      "status": "discovery_only",
+      "official_url": "",
+      "affiliate_url": "",
+      "commission": null,
+      "recurring": null,
+      "cookie_days": null,
+      "application_url": "",
+      "source_url": "https://github.com/yeaight7/awesome-ai-devtools/pull/113",
+      "source": "GitHub PR search",
+      "score": 45,
       "last_verified": null,
       "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
     }
