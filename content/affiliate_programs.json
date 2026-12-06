@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_scanned": "2026-12-05",
+  "last_scanned": "2026-12-06",
   "programs": [
     {
       "name": "Add appqr.io affiliate program",
@@ -2744,6 +2744,21 @@
       "source_url": "https://github.com/unseen1980/awesome-travel/pull/202",
       "source": "GitHub PR search",
       "score": 80,
+      "last_verified": null,
+      "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
+    },
+    {
+      "name": "Add luckystore1/mutantgate to Developer Tools",
+      "status": "discovery_only",
+      "official_url": "",
+      "affiliate_url": "",
+      "commission": null,
+      "recurring": null,
+      "cookie_days": null,
+      "application_url": "",
+      "source_url": "https://github.com/punkpeye/awesome-mcp-servers/pull/21869",
+      "source": "GitHub PR search",
+      "score": 45,
       "last_verified": null,
       "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
     }
