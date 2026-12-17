@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_scanned": "2026-12-15",
+  "last_scanned": "2026-12-17",
   "programs": [
     {
       "name": "Add appqr.io affiliate program",
@@ -2984,6 +2984,21 @@
       "source_url": "https://github.com/mahseema/awesome-ai-tools/pull/3212",
       "source": "GitHub PR search",
       "score": 45,
+      "last_verified": null,
+      "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
+    },
+    {
+      "name": "Add MSH Tools affiliate program",
+      "status": "discovery_only",
+      "official_url": "",
+      "affiliate_url": "",
+      "commission": null,
+      "recurring": null,
+      "cookie_days": null,
+      "application_url": "",
+      "source_url": "https://github.com/Affitor/open-affiliate/pull/727",
+      "source": "GitHub PR search",
+      "score": 65,
       "last_verified": null,
       "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
     }
