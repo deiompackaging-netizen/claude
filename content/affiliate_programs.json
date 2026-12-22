@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_scanned": "2026-12-21",
+  "last_scanned": "2026-12-22",
   "programs": [
     {
       "name": "Add appqr.io affiliate program",
@@ -2999,6 +2999,36 @@
       "source_url": "https://github.com/Affitor/open-affiliate/pull/727",
       "source": "GitHub PR search",
       "score": 65,
+      "last_verified": null,
+      "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
+    },
+    {
+      "name": "Add DevDeals to Startup Programs & Credits",
+      "status": "discovery_only",
+      "official_url": "",
+      "affiliate_url": "",
+      "commission": null,
+      "recurring": null,
+      "cookie_days": null,
+      "application_url": "",
+      "source_url": "https://github.com/avinash201199/founders-kit/pull/176",
+      "source": "GitHub PR search",
+      "score": 45,
+      "last_verified": null,
+      "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
+    },
+    {
+      "name": "Add Seele AI to AI Coding Tools",
+      "status": "discovery_only",
+      "official_url": "",
+      "affiliate_url": "",
+      "commission": null,
+      "recurring": null,
+      "cookie_days": null,
+      "application_url": "",
+      "source_url": "https://github.com/hades217/awesome-ai/pull/275",
+      "source": "GitHub PR search",
+      "score": 60,
       "last_verified": null,
       "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
     }
