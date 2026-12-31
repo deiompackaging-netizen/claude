@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_scanned": "2026-12-30",
+  "last_scanned": "2026-12-31",
   "programs": [
     {
       "name": "Add appqr.io affiliate program",
@@ -3222,6 +3222,21 @@
       "cookie_days": null,
       "application_url": "",
       "source_url": "https://github.com/CrabMen/awesome-websites/pull/42",
+      "source": "GitHub PR search",
+      "score": 45,
+      "last_verified": null,
+      "notes": "Discovery signal only. Verify the official affiliate/referral program before publication."
+    },
+    {
+      "name": "Add Anubis Router to Developer Tools",
+      "status": "discovery_only",
+      "official_url": "",
+      "affiliate_url": "",
+      "commission": null,
+      "recurring": null,
+      "cookie_days": null,
+      "application_url": "",
+      "source_url": "https://github.com/hanishrao/collective-ai-tools/pull/1059",
       "source": "GitHub PR search",
       "score": 45,
       "last_verified": null,
