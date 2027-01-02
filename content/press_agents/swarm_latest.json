@@ -1,15 +1,15 @@
 {
   "system": "DEIOM PRESS GEN-5 Swarm",
-  "generated_at": "2027-01-01T18:59:36.758622+00:00",
+  "generated_at": "2027-01-02T00:35:46.327895+00:00",
   "reports": [
     {
       "system": "DEIOM PRESS GEN-5 Swarm",
-      "cycle": "20270101T185903Z",
+      "cycle": "20270102T003537Z",
       "requested_agent": "ai_upgrade",
       "agents": {
         "ai_upgrade": {
           "agent": "AI Upgrade Agent",
-          "timestamp": "2027-01-01T18:59:03.198259+00:00",
+          "timestamp": "2027-01-02T00:35:37.923443+00:00",
           "provider_registry_count": 4,
           "enabled_credentials_detected": [],
           "actions": [
@@ -38,12 +38,12 @@
     },
     {
       "system": "DEIOM PRESS GEN-5 Swarm",
-      "cycle": "20270101T185903Z",
+      "cycle": "20270102T003519Z",
       "requested_agent": "erp_qa",
       "agents": {
         "erp_qa": {
           "agent": "ERP QA Agent",
-          "timestamp": "2027-01-01T18:59:03.257535+00:00",
+          "timestamp": "2027-01-02T00:35:19.540918+00:00",
           "checks": {
             "html_present": true,
             "script_tags": 0
@@ -73,12 +73,12 @@
     },
     {
       "system": "DEIOM PRESS GEN-5 Swarm",
-      "cycle": "20270101T185902Z",
+      "cycle": "20270102T003521Z",
       "requested_agent": "operations",
       "agents": {
         "operations": {
           "agent": "Operations Agent",
-          "timestamp": "2027-01-01T18:59:02.568841+00:00",
+          "timestamp": "2027-01-02T00:35:21.989814+00:00",
           "detected_capabilities": [
             "quotations",
             "production",
@@ -112,12 +112,12 @@
     },
     {
       "system": "DEIOM PRESS GEN-5 Swarm",
-      "cycle": "20270101T185916Z",
+      "cycle": "20270102T003520Z",
       "requested_agent": "revenue",
       "agents": {
         "revenue": {
           "agent": "Revenue Agent",
-          "timestamp": "2027-01-01T18:59:16.740058+00:00",
+          "timestamp": "2027-01-02T00:35:20.498247+00:00",
           "commercial_assets": [
             "Printing ERP implementation/setup service",
             "Solar/printing quotation workflow customization",
@@ -150,12 +150,12 @@
     },
     {
       "system": "DEIOM PRESS GEN-5 Swarm",
-      "cycle": "20270101T185903Z",
+      "cycle": "20270102T003521Z",
       "requested_agent": "security",
       "agents": {
         "security": {
           "agent": "Security & Reliability Agent",
-          "timestamp": "2027-01-01T18:59:03.619938+00:00",
+          "timestamp": "2027-01-02T00:35:21.978403+00:00",
           "security_checks": [
             "No credentials, OTPs, passwords, or payment details in source control.",
             "No covert device control or unauthorized account actions.",
